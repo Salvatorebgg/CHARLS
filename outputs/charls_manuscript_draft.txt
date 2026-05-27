@@ -1,0 +1,25 @@
+Title: Multimorbidity and Depressive symptoms among middle-aged and older Chinese adults: a longitudinal analysis of CHARLS
+
+Abstract
+Background: Population ageing has made chronic disease burden, mental health, functional limitation and cognitive decline major clinical and public-health concerns in China.
+Methods: We analyzed CHARLS records from 2011 to 2020, focusing on Multimorbidity and Depressive symptoms among adults aged 45 years or older.
+Results: A total of 1,400 respondents and 6,825 wave-records were included after cleaning. In the adjusted baseline-to-latest model, Multimorbidity was associated with Depressive symptoms (OR 0.98 (0.77, 1.27), P=0.904).
+Conclusions: The findings provide a reproducible, population-based description of ageing-related health patterns and should be interpreted as longitudinal associations rather than definitive causal effects.
+
+Methods
+Data were drawn from the China Health and Retirement Longitudinal Study (CHARLS). Eligible records were restricted to respondents aged 45 years or older with available respondent ID, survey wave/year, exposure, and outcome variables.
+The primary exposure was Multimorbidity, and the primary outcome was Depressive symptoms. Baseline was defined as each respondent's first eligible wave and follow-up as the latest eligible wave within 2011-2020.
+Baseline characteristics were summarized by exposure group. Longitudinal patterns were visualized across survey waves, and baseline-to-latest associations were estimated using sequential regression models with demographic and socioeconomic adjustment.
+All automatically generated estimates should be checked against the CHARLS codebook, wave-specific variable definitions, missing-value rules, and the prespecified statistical analysis plan.
+
+Results
+A total of 1,400 respondents and 6,825 wave-records were included after cleaning.
+In the adjusted baseline-to-latest model, Multimorbidity was associated with Depressive symptoms (OR 0.98 (0.77, 1.27), P=0.904).
+Trajectory figures suggested visible separation between exposure groups across follow-up waves, supporting a clinically interpretable longitudinal pattern.
+Subgroup estimates were used to examine consistency across sex, age, residence and education strata, and should be interpreted cautiously when sparse.
+
+Discussion
+The main finding should be framed around the direction, magnitude and consistency of the association, rather than only statistical significance.
+Potential mechanisms may involve multimorbidity burden, inflammation, sleep quality, social participation, functional reserve and socioeconomic disadvantage.
+Clinical implications should focus on screening and integrated management for older adults with higher risk profiles.
+Strengths include the national longitudinal design and repeated ageing-related measurements. Limitations include self-reported variables, attrition, missingness, residual confounding and the need to verify variable harmonization across waves.

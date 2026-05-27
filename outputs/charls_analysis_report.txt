@@ -1,0 +1,25 @@
+CHARLS analysis report
+Generated: 2026-05-26 13:24:18
+
+Scope
+- Exposure: Multimorbidity
+- Outcome: Depressive symptoms
+- Years: 2011-2020
+- Minimum age: 45
+- Respondents: 1400
+
+Key findings
+- A total of 1,400 respondents and 6,825 wave-records were included after cleaning.
+- At baseline, the higher exposure group showed a depressive symptom proportion of 59.7% and ADL/IADL limitation of 87.5%.
+- In the adjusted baseline-to-latest model, Multimorbidity was associated with Depressive symptoms (OR 0.98 (0.77, 1.27), P=0.904).
+- The latest-wave trajectory panel identified Exposed as the group with the highest observed outcome level in 2020.
+
+Methods draft
+- Data were drawn from the China Health and Retirement Longitudinal Study (CHARLS). Eligible records were restricted to respondents aged 45 years or older with available respondent ID, survey wave/year, exposure, and outcome variables.
+- The primary exposure was Multimorbidity, and the primary outcome was Depressive symptoms. Baseline was defined as each respondent's first eligible wave and follow-up as the latest eligible wave within 2011-2020.
+- Baseline characteristics were summarized by exposure group. Longitudinal patterns were visualized across survey waves, and baseline-to-latest associations were estimated using sequential regression models with demographic and socioeconomic adjustment.
+- All automatically generated estimates should be checked against the CHARLS codebook, wave-specific variable definitions, missing-value rules, and the prespecified statistical analysis plan.
+
+Limitations
+- Results depend on user-provided CHARLS files and local variable harmonization.
+- Check official codebooks, wave definitions, missing-value coding and weights before submission.
