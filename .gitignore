@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.log
+qa_*.png
+qa_*.html
+qa_*.csv
+tmp/
+temp/
+.tmp/
+www/data/*.dta
+www/data/*.csv
